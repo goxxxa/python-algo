@@ -10,5 +10,4 @@ def is_correct_bracket_seq(s: str) -> bool:
             return False
     return True
 
-
-print(is_correct_bracket_seq(""))
+solution = is_correct_bracket_seq
